@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+    <Tracking>
+        <ImageTarget name="mergeCube.Bottom" size="1.000000 1.000000"/>
+        <ImageTarget name="mergeCube.Back" size="1.000000 1.000000"/>
+        <ImageTarget name="mergeCube.Left" size="1.000000 1.000000"/>
+        <ImageTarget name="mergeCube.Front" size="1.000000 1.000000"/>
+        <ImageTarget name="mergeCube.Top" size="1.000000 1.000000"/>
+        <ImageTarget name="mergeCube.Right" size="1.000000 1.000000"/>
+        <MultiTarget name="mergeCube">
+            <Part name="mergeCube.Left" translation="-0.5 0 0" rotation="AD: 0 1 0 -90"/>
+            <Part name="mergeCube.Right" translation="0.5 0 0" rotation="AD: 0 1 0 90"/>
+            <Part name="mergeCube.Front" translation="0 0 0.5" rotation="AD: 1 0 0 0"/>
+            <Part name="mergeCube.Back" translation="0 0 -0.5" rotation="AD: 0 1 0 180"/>
+            <Part name="mergeCube.Top" translation="0 0.5 0" rotation="AD: 1 0 0 -90"/>
+            <Part name="mergeCube.Bottom" translation="0 -0.5 0" rotation="AD: 1 0 0 90"/>
+        </MultiTarget>
+    </Tracking>
+</QCARConfig>
